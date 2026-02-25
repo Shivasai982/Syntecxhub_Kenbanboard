@@ -1,0 +1,98 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.board {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.column {
+  border-radius: 8px;
+  padding: 10px;
+  flex: 1;
+  min-width: 250px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.column h2 {
+  text-align: center;
+  color: #0d4af2;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+.task-list {
+  min-height: 200px;
+  padding: 10px;
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  background: #030bee;
+}
+
+.task {
+  background: #08bcea;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: grab;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.task.dragging {
+  opacity: 0.5;
+}
+
+/* Column color themes */
+.todo {
+  background: #04e817;
+}
+.todo h2 {
+  background: #2196f3;
+}
+
+.doing {
+  background: #ff9d00;
+}
+.doing h2 {
+  background: #a67224;
+}
+
+.done {
+  background: #e6560d;
+}
+.done h2 {
+  background: #4caf50;
+}
+
+button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background: #2196f3;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0976e4;
+}
+
+@media (max-width: 768px) {
+  .board {
+    flex-direction: column;
+    align-items: center;
+  }
+}
